@@ -1,0 +1,49 @@
+{
+  "name": "second-opinion",
+  "version": "1.0.0",
+  "description": "Get second opinions from multiple AI models (Gemini, GPT-4, Groq/Llama, DeepSeek) on your code, architecture, or questions. Different models catch different issues - consensus validation for quality.",
+  "author": {
+    "name": "Bobby Don McWilliams II",
+    "email": "bobmcwilliams4@outlook.com"
+  },
+  "repository": "https://github.com/echo-omega-prime/second-opinion-plugin",
+  "license": "MIT",
+  "keywords": [
+    "code-review",
+    "multi-model",
+    "second-opinion",
+    "gemini",
+    "gpt-4",
+    "llama",
+    "groq",
+    "deepseek",
+    "consensus",
+    "quality",
+    "validation"
+  ],
+  "categories": [
+    "code-review",
+    "ai-tools",
+    "productivity"
+  ],
+  "commands": [
+    {
+      "name": "second-opinion",
+      "description": "Get second opinions from multiple AI models on code or questions"
+    }
+  ],
+  "requirements": {
+    "python": ">=3.10",
+    "packages": ["httpx"]
+  },
+  "apiKeys": {
+    "required": [],
+    "optional": [
+      "GOOGLE_API_KEY",
+      "GEMINI_API_KEY",
+      "GROQ_API_KEY",
+      "OPENAI_API_KEY",
+      "TOGETHER_API_KEY"
+    ]
+  }
+}
